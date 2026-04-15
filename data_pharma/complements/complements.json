@@ -1,0 +1,121 @@
+[
+  {
+    "name": "Berocca",
+    "description": "Complément alimentaire riche en vitamines B, vitamine C et minéraux. Il aide à améliorer l’énergie, la concentration et réduit la fatigue physique et mentale, особенно en période de stress ou de surmenage.",
+    "symptoms": ["fatigue", "manque d'énergie", "stress", "baisse de concentration"],
+    "folder": "berocca",
+    "image_name": "berocca.png"
+  },
+  {
+    "name": "Vitafer",
+    "description": "Complément utilisé pour traiter ou prévenir les carences en fer (anémie). Il favorise la production des globules rouges et améliore l’oxygénation du corps.",
+    "symptoms": ["fatigue intense", "pâleur", "vertiges", "essoufflement", "anémie"],
+    "folder": "fer",
+    "image_name": "fer1.jpg"
+  },
+  {
+    "name": "Vitonic",
+    "description": "Complément utilisé pour traiter ou prévenir les carences en fer (anémie). Il favorise la production des globules rouges et améliore l’oxygénation du corps.",
+    "symptoms": ["fatigue intense", "pâleur", "vertiges", "essoufflement", "anémie"],
+    "folder": "fer",
+    "image_name": "fer2.jpg"
+  },
+  {
+    "name": "Fersang",
+    "description": "Complément utilisé pour traiter ou prévenir les carences en fer (anémie). Il favorise la production des globules rouges et améliore l’oxygénation du corps.",
+    "symptoms": ["fatigue intense", "pâleur", "vertiges", "essoufflement", "anémie"],
+    "folder": "fer",
+    "image_name": "fer3.jpg"
+  },
+  {
+    "name": "Forcapil",
+    "description": "Complément destiné à renforcer les cheveux et les ongles. Il stimule la croissance capillaire, réduit la chute des cheveux et améliore leur résistance.",
+    "symptoms": ["chute de cheveux", "cheveux fragiles", "ongles cassants"],
+    "folder": "forcapil",
+    "image_name": "forcapil.jpg"
+  },
+  {
+    "name": "Maré-Mag",
+    "description": "Association de magnésium et vitamine B6 utilisée pour réduire le stress, la fatigue nerveuse et les troubles musculaires.",
+    "symptoms": ["stress", "fatigue", "crampes musculaires", "irritabilité", "troubles du sommeil"],
+    "folder": "magnisium_b6",
+    "image_name": "marin.png"
+  },
+  {
+    "name": "Magnésium Relax",
+    "description": "Association de magnésium et vitamine B6 utilisée pour réduire le stress, la fatigue nerveuse et les troubles musculaires.",
+    "symptoms": ["stress", "fatigue", "crampes musculaires", "irritabilité", "troubles du sommeil"],
+    "folder": "magnisium_b6",
+    "image_name": "oktiv.png"
+  },
+  {
+    "name": "Magnésium",
+    "description": "Association de magnésium et vitamine B6 utilisée pour réduire le stress, la fatigue nerveuse et les troubles musculaires.",
+    "symptoms": ["stress", "fatigue", "crampes musculaires", "irritabilité", "troubles du sommeil"],
+    "folder": "magnisium_b6",
+    "image_name": "phytophera.png"
+  },
+  {
+    "name": "Omega 3",
+    "description": "Acides gras essentiels bénéfiques pour le cœur, le cerveau et la vision. Ils ont également un effet anti-inflammatoire.",
+    "symptoms": ["fatigue mentale", "troubles de mémoire", "problèmes cardiovasculaires", "inflammation"],
+    "folder": "omega3",
+    "image_name": "omega3-1.png"
+  },
+  {
+    "name": "Spiruline",
+    "description": "Algue naturelle très riche en nutriments (protéines, fer, vitamines). Elle booste l’énergie et renforce le système immunitaire.",
+    "symptoms": ["fatigue", "faiblesse", "carence nutritionnelle", "baisse d'immunité"],
+    "folder": "spiruline",
+    "image_name": "spiruline.png"
+  },
+  {
+    "name": "Supradyn",
+    "description": "Multivitamines complètes qui aident à maintenir l’énergie, améliorer les performances physiques et soutenir l’immunité.",
+    "symptoms": ["fatigue générale", "baisse d'énergie", "stress", "manque de vitamines"],
+    "folder": "supradyn",
+    "image_name": "supradyn.jpg"
+  },
+  {
+    "name": "Vitamine C",
+    "description": "Vitamine essentielle avec effet antioxydant. Elle renforce le système immunitaire et aide à lutter contre les infections.",
+    "symptoms": ["fatigue", "rhume", "baisse d'immunité", "infection"],
+    "folder": "vit_c",
+    "image_name": "vitc1.jpg"
+  },
+    {
+    "name": "ViCare-C",
+    "description": "Vitamine essentielle avec effet antioxydant. Elle renforce le système immunitaire et aide à lutter contre les infections.",
+    "symptoms": ["fatigue", "rhume", "baisse d'immunité", "infection"],
+    "folder": "vit_c",
+    "image_name": "vitc2.png"
+  },
+  {
+    "name": "Vitamine D3",
+    "description": "Vitamine importante pour les os, les dents et le système immunitaire. Elle est essentielle en cas de manque d’exposition au soleil.",
+    "symptoms": ["fatigue", "douleurs osseuses", "faiblesse musculaire", "carence en vitamine D"],
+    "folder": "vit_d",
+    "image_name": "vitd2.png"
+  },
+   {
+    "name": "ViCare-D",
+    "description": "Vitamine importante pour les os, les dents et le système immunitaire. Elle est essentielle en cas de manque d’exposition au soleil.",
+    "symptoms": ["fatigue", "douleurs osseuses", "faiblesse musculaire", "carence en vitamine D"],
+    "folder": "vit_d",
+    "image_name": "vitd3.jpg"
+  },
+  {
+    "name": "AlgoZinc",
+    "description": "Oligo-élément essentiel pour l’immunité, la peau et la cicatrisation. Il est souvent utilisé pour traiter les problèmes cutanés.",
+    "symptoms": ["acné", "baisse d'immunité", "mauvaise cicatrisation", "fatigue"],
+    "folder": "zinc",
+    "image_name": "zinc.jpg"
+  },
+  {
+    "name": "ZincBoost",
+    "description": "Oligo-élément essentiel pour l’immunité, la peau et la cicatrisation. Il est souvent utilisé pour traiter les problèmes cutanés.",
+    "symptoms": ["acné", "baisse d'immunité", "mauvaise cicatrisation", "fatigue"],
+    "folder": "zinc",
+    "image_name": "zinc2.jpg"
+  }
+]

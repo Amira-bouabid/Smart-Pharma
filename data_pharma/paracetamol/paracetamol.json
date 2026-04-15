@@ -1,0 +1,79 @@
+[
+  {
+    "name": "Doliprane 500",
+    "description": "Médicament antalgique et antipyrétique à base de paracétamol, utilisé pour traiter les douleurs légères à modérées et la fièvre.",
+    "symptoms": ["fièvre", "maux de tête", "états grippaux"],
+    "folder": "doliprane",
+    "image_name": "doliprane500.jpg"
+  },
+    {
+    "name": "Doliprane 1000",
+    "description": "Médicament antalgique et antipyrétique à base de paracétamol, utilisé pour traiter les douleurs légères à modérées et la fièvre.",
+    "symptoms": ["fièvre", "maux de tête", "états grippaux"],
+    "folder": "doliprane",
+    "image_name": "doliprane1000.jpg"
+  },
+  {
+    "name": "Panadol-500",
+    "description": "Antidouleur et antipyrétique à base de paracétamol, utilisé pour soulager la douleur et réduire la fièvre.",
+    "symptoms": ["douleur", "fièvre", "maux de tête", "états grippaux"],
+    "folder": "panadol",
+    "image_name": "panadol500.png"
+  },
+  {
+    "name": "algostase",
+    "description": "Antidouleur et antipyrétique à base de paracétamol, utilisé pour soulager la douleur et réduire la fièvre.",
+    "symptoms": ["douleur", "fièvre", "maux de tête", "états grippaux"],
+    "folder": "algostase",
+    "image_name": "algostase.jpg"
+  },
+  {
+    "name": "Algesic",
+    "description": "Antidouleur et antipyrétique à base de paracétamol, utilisé pour soulager la douleur et réduire la fièvre.",
+    "symptoms": ["douleur", "fièvre", "maux de tête", "états grippaux"],
+    "folder": "algesic",
+    "image_name": "algesic.jpg"
+  },
+  {
+    "name": "PanadolExtra",
+    "description": "Antidouleur et antipyrétique à base de paracétamol, utilisé pour soulager la douleur et réduire la fièvre.",
+    "symptoms": ["douleur", "fièvre", "maux de tête", "états grippaux"],
+    "folder": "panadol",
+    "image_name": "panadolExtra.png"
+  },
+  {
+    "name": "Efferalgan-500",
+    "description": "Antidouleur et antipyrétique à base de paracétamol, utilisé en cas de douleurs et de fièvre.",
+    "symptoms": ["douleur", "fièvre", "maux de tête", "états grippaux"],
+    "folder": "efferalgan",
+    "image_name": "efferalgan500.jpg"
+  },
+  {
+    "name": "Efferalgan-1000",
+    "description": "Antidouleur et antipyrétique à base de paracétamol, utilisé en cas de douleurs et de fièvre.",
+    "symptoms": ["douleur", "fièvre", "maux de tête", "états grippaux"],
+    "folder": "efferalgan",
+    "image_name": "efferalgan1000.jpg"
+  },
+  {
+    "name": "Dafalgan",
+    "description": "Médicament antalgique et antipyrétique à base de paracétamol, utilisé pour soulager la douleur et la fièvre.",
+    "symptoms": ["douleur", "fièvre", "maux de tête"],
+    "folder": "dafalgan",
+    "image_name": "dafalgan.jpg"
+  },
+  {
+    "name": "Perfalgan",
+    "description": "Paracétamol administré principalement en milieu hospitalier pour traiter la douleur et la fièvre, notamment après une intervention chirurgicale.",
+    "symptoms": ["douleur", "fièvre", "douleurs post-opératoires"],
+    "folder": "perfalgan",
+    "image_name": "perfalgan.png"
+  },
+  {
+    "name": "Stop Algic",
+    "description": "Médicament antalgique et antipyrétique contenant du paracétamol, utilisé pour traiter différents types de douleurs.",
+    "symptoms": ["douleur", "fièvre", "maux de tête", "douleurs musculaires", "douleurs dentaires"],
+    "folder": "stopalgic",
+    "image_name": "stopalgic.jpg"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "name": "smart-pharmacy-ingestion",
+  "version": "1.0.0",
+  "description": "Smart Pharmacy — Script d'ingestion Elasticsearch",
+  "main": "ingest.js",
+  "scripts": {
+    "ingest": "node ingest.js"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.19.1",
+    "axios": "^1.15.0",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "form-data": "^4.0.5",
+    "multer": "^2.1.1"
+  }
+}

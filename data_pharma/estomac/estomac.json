@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Gaviscon",
+    "description": "Gaviscon est un médicament indiqué dans le traitement du reflux gastro-œsophagien. Il forme une barrière protectrice au-dessus du contenu gastrique, empêchant ainsi les remontées acides.",
+    "symptoms": ["brûlures d'estomac", "reflux gastro-œsophagien", "indigestion", "acidité gastrique", "remontées acides"],
+    "folder": "gaviscon",
+    "image_name": "gaviscon.jpg"
+  },
+  {
+    "name": "Maalox",
+    "description": "Maalox est un antiacide qui neutralise l’excès d’acidité gastrique et soulage rapidement les douleurs liées aux brûlures d’estomac.",
+    "symptoms": ["brûlures d'estomac", "acidité gastrique", "reflux", "douleurs gastriques"],
+    "folder": "maalox",
+    "image_name": "maalox.jpg"
+  },
+  {
+    "name": "Mopralpro",
+    "description": "Inhibiteur de la pompe à protons qui réduit la production d’acide gastrique et traite les troubles comme le reflux et la gastrite.",
+    "symptoms": ["reflux gastro-œsophagien", "brûlures d'estomac", "gastrite", "douleurs gastriques", "acidité"],
+    "folder": "mopralpro",
+    "image_name": "mopralpro.jpg"
+  },
+  {
+    "name": "Spasfon",
+    "description": "Spasfon est un antispasmodique utilisé pour soulager les douleurs abdominales liées aux spasmes digestifs.",
+    "symptoms": ["coliques", "maux de ventre", "ballonnement", "spasmes digestifs", "douleurs abdominales"],
+    "folder": "spasfon",
+    "image_name": "spasfon.jpg"
+  },
+  {
+    "name": "Spasmocalm",
+    "description": "Spasmocalm est un antispasmodique utilisé pour réduire les contractions douloureuses du tube digestif.",
+    "symptoms": ["coliques", "maux de ventre", "ballonnement", "spasmes digestifs", "douleurs abdominales"],
+    "folder": "spasmocalm",
+    "image_name": "spasmocalm.jpg"
+  }
+]

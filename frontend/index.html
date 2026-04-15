@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Smart Pharma</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="header-inner">
+    <div class="logo">
+      <svg class="logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect x="2" y="2" width="28" height="28" stroke="#F0768B" rx="8" fill="#2563EB" opacity="0.3"/>
+        <path d="M16 7v18M7 16h18" stroke="#F0768b" stroke-width="2.5" stroke-linecap="round"/>
+        <circle cx="16" cy="16" r="5" stroke="#F0768b" stroke-width="2" fill="none"/>
+      </svg>
+      <span style="color: rgb(3, 3, 76);"style="logo-text">Smart Pharma</span>
+    </div>
+    <span class="header-badge" id="status-badge">Connexion…</span>
+  </div>
+</header>
+
+<!-- MAIN -->
+<main class="main">
+  <section class="hero">
+    <h1 style="color: rgb(3, 3, 76);" class="hero-title">Recherche pharmaceutique intelligente</h1>
+    <p  class="hero-sub">Décrivez un médicament, téléchargez une image ou enregistrez votre voix.</p>
+  </section>
+
+  <!-- PANNEAU DE RECHERCHE -->
+  <section class="search-panel">
+
+    <!-- Switch mode -->
+    <div class="mode-switch">
+      <button class="mode-btn active" data-mode="classic" aria-pressed="true">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M3 5h14M3 10h10M3 15h7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+Recherche classique      </button>
+      <button class="mode-btn" data-mode="ai" aria-pressed="false">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="10" cy="10" r="2" fill="currentColor"/>
+        </svg>
+  Recherche sémantique
+      </button>
+    </div>
+
+<p class="mode-desc" id="mode-desc"></p>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════
+         ONGLETS — TOUJOURS VISIBLES (classic ET IA)
+         MODIFIÉ : display:flex au lieu de display:none
+         ═══════════════════════════════════════════════════════════════════════ -->
+    <div class="input-tabs" id="input-tabs" style="display:flex">
+      <button class="tab-btn active" data-tab="text"  aria-selected="true">Texte</button>
+      <button class="tab-btn"        data-tab="image" aria-selected="false">Image</button>
+      <button class="tab-btn"        data-tab="audio" aria-selected="false">Micro</button>
+    </div>
+
+    <!-- Zone Texte (visible par défaut) -->
+    <div class="input-zone" id="zone-text" style="display:block">
+      <div class="search-bar">
+        <svg class="search-icon" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M14 14l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <input type="text" id="text-input" class="search-input"
+               placeholder="Ex : antalgique pour fièvre et maux de tête…" autocomplete="off"/>
+        <button class="btn-search" id="btn-search-text">
+          Rechercher
+          <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M5 10h10M11 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Zone Image (cachée par défaut, révélée par onglet) -->
+    <div class="input-zone" id="zone-image" style="display:none">
+      <label class="drop-zone" id="drop-zone" for="image-input">
+        <svg viewBox="0 0 48 48" fill="none" class="drop-icon" aria-hidden="true">
+          <rect x="6" y="10" width="36" height="28" rx="4" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="18" cy="22" r="4" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M6 32l10-8 8 6 6-5 12 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M24 6v14M18 10l6-6 6 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <p class="drop-text">Glissez une image ici ou <span class="drop-link">parcourez</span></p>
+
+        <p class="drop-hint">JPG, PNG, WEBP — max 10 Mo</p>
+        <input type="file" id="image-input" accept="image/*" style="display:none"/>
+      </label>
+      <div id="image-preview-wrap" style="display:none">
+        <img id="image-preview" src="" alt="Aperçu"/>
+        <button class="btn-clear-img" id="btn-clear-img" aria-label="Supprimer l'image">✕</button>
+      </div>
+      <button class="btn-search wide" id="btn-search-image" style="display:none">
+        Rechercher par image
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <path d="M5 10h10M11 6l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Zone Audio (cachée par défaut, révélée par onglet) -->
+    <div class="input-zone" id="zone-audio" style="display:none">
+      <div class="audio-zone">
+        <button class="btn-record" id="btn-record" aria-label="Démarrer l'enregistrement">
+          <svg class="mic-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect x="11" y="3" width="10" height="16" rx="5" stroke="currentColor" stroke-width="1.8"/>
+            <path d="M6 16a10 10 0 0020 0" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+            <line x1="16" y1="26" x2="16" y2="29" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <span id="record-label">Enregistrer</span>
+        </button>
+        <div class="audio-status">
+          <div class="wave-bars" id="wave-bars" style="display:none">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <span id="audio-status-text">Appuyez pour parler</span>
+        </div>
+        <audio id="audio-preview" controls style="display:none;width:100%;margin-top:12px"></audio>
+      </div>
+
+      <p class="transcript-zone" id="transcript-zone" style="display:none">
+        <strong>Transcription :</strong> <span id="transcript-text"></span>
+      </p>
+    </div>
+
+  </section>
+
+  <!-- RÉSULTATS -->
+  <section class="results-section" id="results-section">
+    <div class="loader" id="loader" style="display:none">
+      <div class="loader-spinner"></div>
+      <p>Recherche en cours…</p>
+    </div>
+    <div class="error-box" id="error-box" style="display:none">
+      <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+        <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/>
+        <path d="M10 6v5M10 14h.01" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <span id="error-text">Une erreur est survenue.</span>
+    </div>
+    <div class="empty-box" id="empty-box" style="display:none">
+      <p>Aucun médicament trouvé. Essayez d'autres termes.</p>
+    </div>
+    <div class="results-meta" id="results-meta" style="display:none">
+      <span id="results-count"></span>
+      <span class="results-mode-badge" id="results-mode-badge"></span>
+    </div>
+    <div class="results-grid" id="results-grid"></div>
+  </section>
+</main>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modal-overlay" style="display:none" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" id="modal-close" aria-label="Fermer">✕</button>
+    <div class="modal-img-wrap">
+      <img id="modal-img" src="" alt=""/>
+    </div>
+    <div class="modal-body">
+      <p class="modal-famille" id="modal-famille"></p>
+      <h2 class="modal-title"  id="modal-title"></h2>
+      <p class="modal-desc"    id="modal-desc"></p>
+      <div class="modal-symptoms" id="modal-symptoms"></div>
+      <div id="modal-audio-wrap" style="display:none">
+        <p class="modal-audio-label">Description audio</p>
+        <audio id="modal-audio" controls class="modal-audio"></audio>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Zyrtec",
+    "description": "Zyrtec est un antihistaminique de deuxième génération indiqué dans le traitement des manifestations allergiques telles que la rhinite allergique saisonnière ou chronique et l’urticaire. Il agit en bloquant les récepteurs H1 de l’histamine, réduisant ainsi efficacement les symptômes allergiques sans provoquer de somnolence importante.",
+    "symptoms": ["éternuements", "nez qui coule", "congestion", "démangeaisons", "réactions allergiques"],
+    "folder": "zyrtec",
+    "image_name": "zyrtec.jpg"
+  },
+  {
+    "name": "Clarityne",
+    "description": "Clarityne est un antihistaminique non sédatif utilisé pour soulager les symptômes des allergies respiratoires et cutanées. Il permet de réduire les éternuements, l’écoulement nasal et les démangeaisons.",
+    "symptoms": ["nez qui coule", "éternuements", "yeux larmoyants"],
+    "folder": "clarityne",
+    "image_name": "clarityne.jpeg"
+  },
+  {
+    "name": "Aerius",
+    "description": "Aerius est un antihistaminique utilisé pour traiter les symptômes des allergies, notamment l’urticaire et la rhinite allergique. Il réduit les démangeaisons, les rougeurs et les réactions allergiques cutanées.",
+    "symptoms": ["allergie alimentaire", "urticaire", "démangeaisons", "yeux rouges"],
+    "folder": "aerius",
+    "image_name": "aerius.png"
+  },
+  {
+    "name": "Polaramine",
+    "description": "Polaramine est un antihistaminique utilisé dans le traitement des réactions allergiques cutanées. Il est efficace contre les démangeaisons, les rougeurs et les éruptions cutanées.",
+    "symptoms": ["démangeaisons", "rougeurs", "urticaire"],
+    "folder": "polaramine",
+    "image_name": "polaramine.jpg"
+  },
+  {
+    "name": "Atarax",
+    "description": "Atarax est un antihistaminique aux propriétés sédatives utilisé pour traiter les démangeaisons liées aux allergies cutanées et calmer l’anxiété associée.",
+    "symptoms": ["démangeaisons", "irritations", "allergie cutanée"],
+    "folder": "atarax",
+    "image_name": "atarax.png"
+  },
+  {
+    "name": "Xyzal",
+    "description": "Xyzal est un antihistaminique moderne utilisé pour traiter les symptômes allergiques tels que la rhinite allergique et l’urticaire chronique.",
+    "symptoms": ["gonflement", "démangeaisons", "réactions allergiques"],
+    "folder": "xyzal",
+    "image_name": "xyzal.png"
+  }
+]

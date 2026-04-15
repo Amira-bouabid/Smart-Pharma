@@ -1,0 +1,51 @@
+[
+  {
+    "name": "Toplexil",
+    "description": "Toplexil est un antitussif indiqué dans le traitement de la toux sèche irritative. Il agit en inhibant le réflexe de la toux au niveau central, permettant de réduire l’irritation des voies respiratoires supérieures et d’améliorer le confort, notamment la nuit.",
+    "symptoms": ["toux sèche", "toux irritative", "gorge sèche", "irritation de la gorge", "toux nocturne", "gêne respiratoire"],
+    "folder": "toplexil",
+    "image_name": "toplexil.jpg"
+  },
+  {
+    "name": "Exomuc",
+    "description": "Exomuc est un mucolytique utilisé pour fluidifier les sécrétions bronchiques épaisses et faciliter leur élimination. Il est indiqué dans les affections respiratoires avec toux grasse et encombrement bronchique.",
+    "symptoms": ["toux grasse", "toux productive", "mucus épais", "congestion bronchique", "difficulté à expectorer"],
+    "folder": "exomuc",
+    "image_name": "exomuc.jpg"
+  },
+  {
+    "name": "Mucodrill",
+    "description": "Mucodrill est un mucolytique effervescent qui aide à fluidifier le mucus et facilite son élimination lors des infections respiratoires.",
+    "symptoms": ["toux grasse", "mucus", "expectoration difficile", "congestion", "bronchite"],
+    "folder": "mucodrill",
+    "image_name": "mucodrill.png"
+  },
+  {
+    "name": "Stodal",
+    "description": "Stodal est un sirop homéopathique utilisé pour traiter la toux sèche et la toux grasse. Il agit sur l’irritation des voies respiratoires et aide à améliorer le confort respiratoire.",
+    "symptoms": ["toux sèche", "toux grasse", "toux mixte", "irritation de la gorge", "mucus"],
+    "folder": "stodal",
+    "image_name": "stodal.jpg"
+  },
+  {
+    "name": "Bronchokod",
+    "description": "Bronchokod est un expectorant qui facilite l’élimination du mucus en cas de toux grasse. Il aide à dégager les bronches et améliore la respiration.",
+    "symptoms": ["toux grasse", "mucus", "encombrement bronchique", "expectoration", "respiration difficile"],
+    "folder": "bronchokod",
+    "image_name": "bronchokod.jpg"
+  },
+  {
+    "name": "Humex",
+    "description": "Humex est un médicament utilisé pour soulager les symptômes de la toux et des affections respiratoires associées. Il aide à réduire la congestion et améliore le confort respiratoire.",
+    "symptoms": ["toux", "toux sèche", "toux grasse", "congestion", "gorge irritée"],
+    "folder": "humex",
+    "image_name": "humex.jpg"
+  },
+  {
+    "name": "Phytoxyl Sirop",
+    "description": "Phytoxyl est un sirop phytothérapique utilisé pour calmer la toux sèche et apaiser les irritations de la gorge. Il forme un film protecteur sur les muqueuses et réduit la sensation de gêne respiratoire.",
+    "symptoms": ["toux sèche", "toux irritative", "gorge irritée", "gêne respiratoire", "toux persistante"],
+    "folder": "phytoxil",
+    "image_name": "phytoxil.jpg"
+  }
+]

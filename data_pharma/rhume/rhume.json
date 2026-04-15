@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Humex Rhume",
+    "description": "Humex Rhume est utilisé pour traiter les symptômes du rhume tels que la congestion nasale et les éternuements.",
+    "symptoms": ["rhume", "nez bouché", "congestion nasale", "éternuements", "écoulement nasal"],
+    "folder": "humex_rhume",
+    "image_name": "humex_rhume.jpg"
+  },
+  {
+    "name": "Dolirhume",
+    "description": "Dolirhume associe un antalgique et un décongestionnant pour soulager les symptômes du rhume.",
+    "symptoms": ["rhume", "fièvre", "nez bouché", "douleur", "congestion"],
+    "folder": "dolirhume",
+    "image_name": "dolirhume.jpg"
+  },
+  {
+    "name": "Rhinathiol",
+    "description": "Rhinathiol est un mucolytique qui facilite la respiration en fluidifiant les sécrétions bronchiques.",
+    "symptoms": ["rhume", "toux grasse", "mucus", "congestion", "nez bouché"],
+    "folder": "rhinathiol",
+    "image_name": "rhinathiol.jpg"
+  },
+  {
+    "name": "Rhinadvil",
+    "description": "Rhinadvil est utilisé pour traiter les symptômes du rhume tout en réduisant la douleur et la fièvre.",
+    "symptoms": ["rhume", "fièvre", "douleur", "maux de tête", "congestion"],
+    "folder": "rhinadvil",
+    "image_name": "rhinadvil.jpg"
+  },
+  {
+    "name": "Fervex",
+    "description": "Fervex est indiqué dans le traitement symptomatique du rhume et des états grippaux.",
+    "symptoms": ["rhume", "fièvre", "maux de tête", "écoulement nasal", "fatigue"],
+    "folder": "fervex",
+    "image_name": "fervex.png"
+  }
+]
